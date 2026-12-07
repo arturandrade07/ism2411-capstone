@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Mac and presentation files
+.DS_Store
+*.pptx
